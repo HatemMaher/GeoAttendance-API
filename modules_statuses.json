@@ -1,0 +1,9 @@
+{
+    "Auth": true,
+    "User": true,
+    "Attendance": true,
+    "Location": true,
+    "Admin": true,
+    "Analytics": true,
+    "Audit": true
+}
